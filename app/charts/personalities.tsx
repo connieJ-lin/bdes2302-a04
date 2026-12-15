@@ -46,7 +46,7 @@ export function PersonalitiesChart() {
   return (
     <Card>
       <CardHeader className="items-center">
-        <CardTitle>Radar Chart - Legend</CardTitle>
+        <CardTitle>Player Personalities</CardTitle>
         <CardDescription>
           Showing total visitors for the last 6 months
         </CardDescription>
