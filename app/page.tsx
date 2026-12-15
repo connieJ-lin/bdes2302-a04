@@ -1,5 +1,12 @@
 import { Pixelify_Sans, Ubuntu_Mono } from "next/font/google";
 
+import { SubgenresChart } from "./charts/subgenres";
+import { GrowthChart } from "./charts/growth";
+import { PlatformsChart } from "./charts/platforms";
+import { PopularityChart } from "./charts/popularity";
+import { PersonalitiesChart } from "./charts/personalities";
+import { MotiveChart } from "./charts/motivations";
+
 const pixSans = Pixelify_Sans({
   weight: "600",
   subsets: ["latin"],
@@ -21,14 +28,15 @@ export default function Home() {
           <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
         </div>
         <div id="data_grid" className="grid max-sm:grid-cols-1 max-lg:grid-cols-2 grid-cols-3 gap-4">
-        <></>
-        <></>
-        <></>
-        <></>
-        <></>
-        <></>
+          <SubgenresChart />
+          <MotiveChart />
+          <GrowthChart />
+          <PopularityChart />
+          <PersonalitiesChart />
+          <PlatformsChart />
         </div>
       </div>
     </main>
   );
 }
+
