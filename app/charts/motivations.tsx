@@ -21,35 +21,60 @@ import {
 export const description = "A simple pie chart"
 
 const chartData = [
-  { browser: "chrome", visitors: 275, fill: "var(--color-chrome)" },
-  { browser: "safari", visitors: 200, fill: "var(--color-safari)" },
-  { browser: "firefox", visitors: 187, fill: "var(--color-firefox)" },
-  { browser: "edge", visitors: 173, fill: "var(--color-edge)" },
-  { browser: "other", visitors: 90, fill: "var(--color-other)" },
+  { motive: "reflection", score: 6.05, fill: "#F7D046" },
+  { motive: "agency", score: 5.8, fill: "#3C6EB4 " },
+  { motive: "Escapism", score: 5.72, fill: "#5CBDE9" },
+  { motive: "ma", score: 5.59, fill: "#F1A049" },
+  { motive: "Narrative", score: 5.42, fill: "#EC6040" },
+  { motive: "Performance", score: 5.09, fill: "#B97CF7" },
+  { motive: "Habit", score: 4.99, fill: "#86D347" },
+  { motive: "Pastime", score: 4.58, fill: "#EE824A" },
+  { motive: "realization", score: 4.53, fill: "#CB9CF9" },
+  { motive: "Social", score: 3.49, fill: "#E8F585" },
 ]
 
 const chartConfig = {
-  visitors: {
-    label: "Visitors",
+  score: {
+    label: "Score",
   },
-  chrome: {
-    label: "Chrome",
+  reflection: {
+    label: "Self-reflection",
     color: "var(--chart-1)",
   },
-  safari: {
-    label: "Safari",
+  agency: {
+    label: "Agency",
     color: "var(--chart-2)",
   },
-  firefox: {
-    label: "Firefox",
+  Escapism: {
+    label: "Escapism",
     color: "var(--chart-3)",
   },
-  edge: {
-    label: "Edge",
+  ma: {
+    label: "Meaningful affect",
     color: "var(--chart-4)",
   },
-  other: {
-    label: "Other",
+  Narrative: {
+    label: "Narrative",
+    color: "var(--chart-5)",
+  },
+  Performance: {
+    label: "Performance",
+    color: "var(--chart-1)",
+  },
+  Habit: {
+    label: "Habit",
+    color: "var(--chart-2)",
+  },
+  Pastime: {
+    label: "Pastime",
+    color: "var(--chart-3)",
+  },
+  realization: {
+    label: "Self-realization",
+    color: "var(--chart-4)",
+  },
+  Social: {
+    label: "Social",
     color: "var(--chart-5)",
   },
 } satisfies ChartConfig
@@ -59,30 +84,22 @@ export function MotiveChart() {
     <Card className="flex flex-col">
       <CardHeader className="items-center pb-0">
         <CardTitle>Player Motivations</CardTitle>
-        <CardDescription>January - June 2024</CardDescription>
+        <CardDescription>The top 10 reasons players reach for cozy games</CardDescription>
       </CardHeader>
       <CardContent className="flex-1 pb-0">
         <ChartContainer
           config={chartConfig}
-          className="mx-auto aspect-square max-h-[250px]"
+          className="mx-auto aspect-square max-h-[360px]"
         >
           <PieChart>
             <ChartTooltip
               cursor={false}
               content={<ChartTooltipContent hideLabel />}
             />
-            <Pie data={chartData} dataKey="visitors" nameKey="browser" />
+            <Pie data={chartData} dataKey="score" nameKey="motive" />
           </PieChart>
         </ChartContainer>
       </CardContent>
-      <CardFooter className="flex-col gap-2 text-sm">
-        <div className="flex items-center gap-2 leading-none font-medium">
-          Trending up by 5.2% this month <TrendingUp className="h-4 w-4" />
-        </div>
-        <div className="leading-none text-muted-foreground">
-          Showing total visitors for the last 6 months
-        </div>
-      </CardFooter>
     </Card>
   )
 }

@@ -21,7 +21,7 @@ const ubuntuMono = Ubuntu_Mono({
 export default function Home() {
   return (
     <main className="flex min-h-screen items-center justify-center bg-background p-6 text-foreground">
-      <div className="w-full max-w-4xl space-y-6">
+      <div className="w-full max-w-7xl space-y-6">
         <div id="hero" className="space-y-3">
           <h1 className={`text-[36pt] ${pixSans.className}`}>
             What is Cozy Gaming?</h1>
@@ -31,11 +31,11 @@ export default function Home() {
         </div>
         <div id="data_grid" className={`grid max-sm:grid-cols-1 max-lg:grid-cols-2 grid-cols-3 gap-4 ${ubuntuMono.className}`}>
           <SubgenresChart />
-          <MotiveChart />
           <GrowthChart />
+          <PlatformsChart />
           <PopularityChart />
           <PersonalitiesChart />
-          <PlatformsChart />
+          <MotiveChart />
         </div>
         <div id="footer" className="space-y-3">
           <p className={`text-sm text-center ${ubuntuMono.className}`}>
