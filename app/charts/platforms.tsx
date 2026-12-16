@@ -23,22 +23,34 @@ import {
 export const description = "A stacked bar chart with a legend"
 
 const chartData = [
-  { month: "January", desktop: 186, mobile: 80 },
-  { month: "February", desktop: 305, mobile: 200 },
-  { month: "March", desktop: 237, mobile: 120 },
-  { month: "April", desktop: 73, mobile: 190 },
-  { month: "May", desktop: 209, mobile: 130 },
-  { month: "June", desktop: 214, mobile: 140 },
+  { year: "2021", switch: 9, playstation: 0, steam: 2, xbox: 3, mobile: 0 },
+  { year: "2022", switch: 19, playstation: 3, steam: 18, xbox: 7, mobile: 2 },
+  { year: "2023", switch: 22, playstation: 12, steam: 19, xbox: 11, mobile: 9 },
+  { year: "2024", switch: 31, playstation: 20, steam: 28, xbox: 17, mobile: 15 },
+  { year: "2025", switch: 40, playstation: 29, steam: 37, xbox: 24, mobile: 21 },
+  { year: "2026", switch: 48, playstation: 35, steam: 45, xbox: 30, mobile: 27 },
 ]
 
 const chartConfig = {
-  desktop: {
-    label: "Desktop",
+  switch: {
+    label: "Switch",
     color: "var(--chart-1)",
+  },
+   playstation: {
+    label: "PlayStation",
+    color: "var(--chart-2)",
+  },
+  steam: {
+    label: "Steam",
+    color: "var(--chart-3)",
+  },
+  xbox: {
+    label: "Xbox",
+    color: "var(--chart-4)",
   },
   mobile: {
     label: "Mobile",
-    color: "var(--chart-2)",
+    color: "var(--chart-5)",
   },
 } satisfies ChartConfig
 
@@ -47,14 +59,14 @@ export function PlatformsChart() {
     <Card>
       <CardHeader>
         <CardTitle>Most Popular Platforms</CardTitle>
-        <CardDescription>January - June 2024</CardDescription>
+        <CardDescription>2021 to 2026</CardDescription>
       </CardHeader>
       <CardContent>
         <ChartContainer config={chartConfig}>
           <BarChart accessibilityLayer data={chartData}>
             <CartesianGrid vertical={false} />
             <XAxis
-              dataKey="month"
+              dataKey="year"
               tickLine={false}
               tickMargin={10}
               axisLine={false}
@@ -63,15 +75,31 @@ export function PlatformsChart() {
             <ChartTooltip content={<ChartTooltipContent hideLabel />} />
             <ChartLegend content={<ChartLegendContent />} />
             <Bar
-              dataKey="desktop"
+              dataKey="switch"
               stackId="a"
-              fill="var(--color-desktop)"
+              fill="var(--color-switch)"
               radius={[0, 0, 4, 4]}
             />
             <Bar
+              dataKey="playstation"
+              stackId="a"
+              fill="var(--color-playstation)"
+              radius={[4, 4, 0, 0]}
+            />
+            <Bar
+              dataKey="xbox"
+              stackId="a"
+              fill="var(--color-xbox)"
+              radius={[4, 4, 0, 0]}
+            /><Bar
               dataKey="mobile"
               stackId="a"
               fill="var(--color-mobile)"
+              radius={[4, 4, 0, 0]}
+            /><Bar
+              dataKey="steam"
+              stackId="a"
+              fill="var(--color-steam)"
               radius={[4, 4, 0, 0]}
             />
           </BarChart>
@@ -79,10 +107,10 @@ export function PlatformsChart() {
       </CardContent>
       <CardFooter className="flex-col items-start gap-2 text-sm">
         <div className="flex gap-2 leading-none font-medium">
-          Trending up by 5.2% this month <TrendingUp className="h-4 w-4" />
+          Trending up by 5.2% this year <TrendingUp className="h-4 w-4" />
         </div>
         <div className="leading-none text-muted-foreground">
-          Showing total visitors for the last 6 months
+          Showing preferred platforms in the last 5 year
         </div>
       </CardFooter>
     </Card>
