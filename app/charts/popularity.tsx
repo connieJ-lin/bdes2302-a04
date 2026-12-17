@@ -37,11 +37,11 @@ const data = [
 ]
 
 const options = {
-  colorAxis: { colors: ["#dbeafe", "#3b82f6", "#1d4ed8"] }, // Tailwind blue-100 -> blue-500 -> blue-700
+  colorAxis: { colors: ["#dbc6f1", "#B97CF7", "#8225df"] }, // Tailwind blue-100 -> blue-500 -> blue-700
   backgroundColor: "transparent",
-  datalessRegionColor: "#f1f5f9", // Tailwind slate-100
+  datalessRegionColor: "#dcc1b4", // Tailwind slate-100
   defaultColor: "#f1f5f9",
-  legend: { textStyle: { color: "#64748b", fontSize: 12 } },
+  legend: { textStyle: { color: "#8b8864", fontSize: 12 } },
 }
 
 export function PopularityChart() {
@@ -50,7 +50,7 @@ export function PopularityChart() {
       <CardHeader>
         <CardTitle>Worldwide Popularity</CardTitle>
         <CardDescription>
-          Showing engagement levels for the last 5 years
+          Worldwide engagement levels for the last 5 years
         </CardDescription>
       </CardHeader>
       <CardContent className="flex justify-center">

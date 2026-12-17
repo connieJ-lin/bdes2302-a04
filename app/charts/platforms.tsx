@@ -59,7 +59,7 @@ export function PlatformsChart() {
     <Card>
       <CardHeader>
         <CardTitle>Most Popular Platforms</CardTitle>
-        <CardDescription>2021 to 2026</CardDescription>
+        <CardDescription>From 2021 to 2026</CardDescription>
       </CardHeader>
       <CardContent>
         <ChartContainer config={chartConfig}>
@@ -107,10 +107,10 @@ export function PlatformsChart() {
       </CardContent>
       <CardFooter className="flex-col items-start gap-2 text-sm">
         <div className="flex gap-2 leading-none font-medium">
-          Trending up by 5.2% this year <TrendingUp className="h-4 w-4" />
+          Switch seems to take the lead! <TrendingUp className="h-4 w-4" />
         </div>
         <div className="leading-none text-muted-foreground">
-          Showing preferred platforms in the last 5 year
+          Cozy games feel right at home on the Nintendo Switch because you can curl up and play them in handheld mode, a few relaxed minutes at a time, and Nintendo's own Animal Crossing: New Horizons helped make the console the go-to place for cozy games.
         </div>
       </CardFooter>
     </Card>
