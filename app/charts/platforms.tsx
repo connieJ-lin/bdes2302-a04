@@ -23,12 +23,12 @@ import {
 export const description = "A stacked bar chart with a legend"
 
 const chartData = [
-  { year: "2021", switch: 9, playstation: 0, steam: 2, xbox: 3, mobile: 0 },
-  { year: "2022", switch: 19, playstation: 3, steam: 18, xbox: 7, mobile: 2 },
-  { year: "2023", switch: 22, playstation: 12, steam: 19, xbox: 11, mobile: 9 },
-  { year: "2024", switch: 31, playstation: 20, steam: 28, xbox: 17, mobile: 15 },
-  { year: "2025", switch: 40, playstation: 29, steam: 37, xbox: 24, mobile: 21 },
-  { year: "2026", switch: 48, playstation: 35, steam: 45, xbox: 30, mobile: 27 },
+  { year: "'21", switch: 9, playstation: 0, steam: 2, xbox: 3, mobile: 0 },
+  { year: "'22", switch: 19, playstation: 3, steam: 18, xbox: 7, mobile: 2 },
+  { year: "'23", switch: 22, playstation: 12, steam: 19, xbox: 11, mobile: 9 },
+  { year: "'24", switch: 31, playstation: 20, steam: 28, xbox: 17, mobile: 15 },
+  { year: "'25", switch: 40, playstation: 29, steam: 37, xbox: 24, mobile: 21 },
+  { year: "'26", switch: 48, playstation: 35, steam: 45, xbox: 30, mobile: 27 },
 ]
 
 const chartConfig = {

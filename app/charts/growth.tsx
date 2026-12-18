@@ -21,8 +21,7 @@ import {
 export const description = "A multiple line chart"
 
 const chartData = [
-  { year: "'20", cozy: 4, casual: 9, relaxing: 6},
-  
+  { year: "'21", cozy: 4, casual: 9, relaxing: 6},
   { year: "'22", cozy: 12, casual: 12, relaxing: 8 },
   { year: "'23", cozy: 16, casual: 15, relaxing: 9 },
   { year: "'24", cozy: 20, casual: 18, relaxing: 10 },

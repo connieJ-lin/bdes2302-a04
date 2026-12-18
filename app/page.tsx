@@ -67,7 +67,7 @@ export default function Home() {
           </div>
 
           <section className="flex flex-col justify-center space-y-3 rounded-2xl bg-foreground/5 p-8 lg:row-span-2">
-            <h2 className={`text-2xl ${pixSans.className}`}>Why we play</h2>
+            <h2 className={`text-2xl ${pixSans.className}`}>Why we play?</h2>
             <p className="text-md">
               People play cozy games because they offer a rare kind of low-stakes control—a safe space to unwind, restore order to a small corner of a world, and enjoy simple routines without the fear of failing or falling behind. After a draining day, they deliver the quiet satisfaction of progress and comfort, letting players disconnect from real-world stress while staying gently engaged.            </p>
           </section>
@@ -79,7 +79,7 @@ export default function Home() {
             <MotiveChart />
           </div>
          <section className="flex flex-col justify-center space-y-3 rounded-2xl bg-foreground/5 p-8 lg:px-6">
-            <h2 className={`text-2xl ${pixSans.className}`}>Why cozy games</h2>
+            <h2 className={`text-2xl ${pixSans.className}`}>Why cozy games?</h2>
             <p className="text-md">
              We chose this topic because we are cozy gamers ourselves and genuinely love winding down with games like Stardew Valley and Pokopia.
             </p>
